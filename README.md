@@ -15,5 +15,5 @@ Antes de rodar o script, realize as seguintes operações:
 
 ### Comandos
 
-python -m pip install requests
-python -m pip install selenium
+- python -m pip install requests
+- python -m pip install selenium
